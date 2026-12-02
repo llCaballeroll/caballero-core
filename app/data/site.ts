@@ -21,7 +21,7 @@ export const brand = {
 export const stats = [
   { value: '7+', label: 'años resolviendo TI en empresas' },
   { value: '26', label: 'sucursales con soporte y sistemas a cargo' },
-  { value: '5', label: 'apps y juegos propios publicados o en revisión' },
+  { value: '7', label: 'apps y juegos propios publicados' },
   { value: 'IA', label: 'en cada proyecto para entregar más rápido' }
 ]
 
@@ -97,6 +97,8 @@ export interface App {
 }
 
 export const apps: App[] = [
+  { name: 'Bacter.io', text: 'Bacterias en guerra: come, evoluciona por 36 cepas y vence a los jefes.', meta: 'iPhone · Android', img: 'img/apps/app-bacterio.jpg', href: 'https://llcaballeroll.github.io/bacterio_web/' },
+  { name: 'Cifra: Math IQ', text: 'Acertijos de lógica y números que estiman tu IQ, en 16 idiomas.', meta: 'iPhone · Android', img: 'img/apps/app-cifra.jpg', href: 'https://llcaballeroll.github.io/cifra_math_iq_web/' },
   { name: 'MUTA', text: 'Gira, atrapa y muta. Juego casual con 20 skins y dos modos de juego.', meta: 'Android · iPhone', img: 'img/apps/juego-muta.jpg', href: 'https://llcaballeroll.github.io/muta_web/' },
   { name: 'Orbita – Wrist Browser', text: 'Navegador web completo para Apple Watch, en 33 idiomas.', meta: 'Apple Watch · iPhone', img: 'img/apps/app-orbita.jpg', href: 'https://llcaballeroll.github.io/orbita_browser_web/' },
   { name: 'Snake Islands', text: 'El clásico renovado: 10 islas, 77 skins y récords en línea.', meta: 'iPhone · Android', img: 'img/apps/juego-snake-islands.jpg', href: 'https://llcaballeroll.github.io/snake_islands_web/' },
