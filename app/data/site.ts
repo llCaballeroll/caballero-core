@@ -97,6 +97,7 @@ export interface App {
 }
 
 export const apps: App[] = [
+  { name: 'Anti-IA', text: 'Retos de programación en un IDE de bolsillo: 120 niveles y duelos contra una IA.', meta: 'iPhone · Android', img: 'img/apps/app-antiia.jpg', href: 'https://llcaballeroll.github.io/anti_ia_web/' },
   { name: 'Bacter.io', text: 'Bacterias en guerra: come, evoluciona por 36 cepas y vence a los jefes.', meta: 'iPhone · Android', img: 'img/apps/app-bacterio.jpg', href: 'https://llcaballeroll.github.io/bacterio_web/' },
   { name: 'Cifra: Math IQ', text: 'Acertijos de lógica y números que estiman tu IQ, en 16 idiomas.', meta: 'iPhone · Android', img: 'img/apps/app-cifra.jpg', href: 'https://llcaballeroll.github.io/cifra_math_iq_web/' },
   { name: 'MUTA', text: 'Gira, atrapa y muta. Juego casual con 20 skins y dos modos de juego.', meta: 'Android · iPhone', img: 'img/apps/juego-muta.jpg', href: 'https://llcaballeroll.github.io/muta_web/' },
