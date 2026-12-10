@@ -34,7 +34,7 @@ const base = useRuntimeConfig().app.baseURL
       </div>
 
       <div class="mosaic" aria-label="Algunos proyectos publicados">
-        <template v-for="app in apps" :key="app.name">
+        <template v-for="app in apps.filter(a => a.href)" :key="app.name">
           <a v-if="app.href" :href="app.href" target="_blank" rel="noopener noreferrer" :title="app.name">
             <img :src="base + app.img" :alt="app.name" width="110" height="110">
           </a>

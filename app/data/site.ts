@@ -21,7 +21,7 @@ export const brand = {
 export const stats = [
   { value: '7+', label: 'años resolviendo TI en empresas' },
   { value: '26', label: 'sucursales con soporte y sistemas a cargo' },
-  { value: '9', label: 'apps y juegos propios publicados' },
+  { value: '10', label: 'apps y juegos propios publicados' },
   { value: 'IA', label: 'en cada proyecto para entregar más rápido' }
 ]
 
@@ -105,6 +105,7 @@ export const apps: App[] = [
   { name: 'Cifra: Math IQ', text: 'Acertijos de lógica y números que estiman tu IQ, en 16 idiomas.', meta: 'iPhone · Android', img: 'img/apps/app-cifra.jpg', href: 'https://llcaballeroll.github.io/cifra_math_iq_web/' },
   { name: 'Stickbeat', text: 'Stickers con sonido a partir de tus fotos, para WhatsApp, Telegram e iMessage.', meta: 'iPhone · Android', img: 'img/apps/app-stickbeat.jpg', href: 'https://llcaballeroll.github.io/stickbeat_web/' },
   { name: 'Orbita – Wrist Browser', text: 'Navegador web completo para Apple Watch, en 33 idiomas.', meta: 'Apple Watch · iPhone', img: 'img/apps/app-orbita.jpg', href: 'https://llcaballeroll.github.io/orbita_browser_web/' },
+  { name: 'Flote', text: 'Notas adhesivas para Mac que flotan sobre todas las apps, con recordatorios y notas privadas.', meta: 'Mac', img: 'img/apps/app-flote.jpg', href: 'https://llcaballeroll.github.io/Flote_web/' },
   { name: 'MUTA', text: 'Gira, atrapa y muta. Juego casual con 20 skins y dos modos de juego.', meta: 'Android · iPhone', img: 'img/apps/juego-muta.jpg', href: 'https://llcaballeroll.github.io/muta_web/' },
   { name: 'Crazy Chicken', text: 'Persecución en una granja de juguete, con modelos 3D hechos con IA.', meta: 'En desarrollo', img: 'img/apps/juego-crazy-chicken.jpg', soon: true }
 ]
