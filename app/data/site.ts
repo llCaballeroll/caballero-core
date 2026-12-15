@@ -106,6 +106,7 @@ export const apps: App[] = [
   { name: 'Stickbeat', text: 'Stickers con sonido a partir de tus fotos, para WhatsApp, Telegram e iMessage.', meta: 'iPhone · Android', img: 'img/apps/app-stickbeat.jpg', href: 'https://llcaballeroll.github.io/stickbeat_web/' },
   { name: 'Orbita – Wrist Browser', text: 'Navegador web completo para Apple Watch, en 33 idiomas.', meta: 'Apple Watch · iPhone', img: 'img/apps/app-orbita.jpg', href: 'https://llcaballeroll.github.io/orbita_browser_web/' },
   { name: 'Flote', text: 'Notas adhesivas para Mac que flotan sobre todas las apps, con recordatorios y notas privadas.', meta: 'Mac', img: 'img/apps/app-flote.jpg', href: 'https://llcaballeroll.github.io/Flote_web/' },
+  { name: 'ArcDrop', text: 'AirDrop desde la barra de menú: arrastra, junta archivos y compártelos al instante.', meta: 'Mac', img: 'img/apps/app-arcdrop.jpg', href: 'https://llcaballeroll.github.io/ArcDrop_WEB/' },
   { name: 'MUTA', text: 'Gira, atrapa y muta. Juego casual con 20 skins y dos modos de juego.', meta: 'Android · iPhone', img: 'img/apps/juego-muta.jpg', href: 'https://llcaballeroll.github.io/muta_web/' },
   { name: 'Crazy Chicken', text: 'Persecución en una granja de juguete, con modelos 3D hechos con IA.', meta: 'En desarrollo', img: 'img/apps/juego-crazy-chicken.jpg', soon: true }
 ]
